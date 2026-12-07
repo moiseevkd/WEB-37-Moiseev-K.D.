@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Страница не найдена — Волгатех</title>
+    <style>
+        /* Общие стили в академическом стиле Оксфорда */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Times New Roman', Times, serif;
+            color: #1e1e1e;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            
+            /* Элегантная фоновая графика: академический ромбовидный узор (паттерн) */
+            background-color: #f4f6f9;
+            background-image: 
+                linear-gradient(30deg, #e2e7f0 12%, transparent 12.5%, transparent 87%, #e2e7f0 87.5%, #e2e7f0),
+                linear-gradient(150deg, #e2e7f0 12%, transparent 12.5%, transparent 87%, #e2e7f0 87.5%, #e2e7f0),
+                linear-gradient(30deg, #e2e7f0 12%, transparent 12.5%, transparent 87%, #e2e7f0 87.5%, #e2e7f0),
+                linear-gradient(150deg, #004cd9 12%, transparent 12.5%, transparent 87%, #e2e7f0 87.5%, #e2e7f0),
+                linear-gradient(60deg, #cbd5e1 25%, transparent 25.5%, transparent 75%, #cbd5e1 75.5%, #cbd5e1),
+                linear-gradient(60deg, #cbd5e1 25%, transparent 25.5%, transparent 75%, #cbd5e1 75.5%, #cbd5e1);
+            background-size: 40px 70px;
+            background-position: 0 0, 0 0, 20px 35px, 20px 35px, 0 0, 20px 35px;
+        }
+
+        /* Карточка информационного блока */
+        .error-container {
+            background-color: rgba(158, 158, 158, 0.98);
+            padding: 50px 60px;
+            border-radius: 2px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+            border-top: 8px solid #5d85b3; /* Фирменный темно-синий цвет Oxford Blue */
+            max-width: 600px;
+            text-align: center;
+        }
+
+        /* Стилизация текста */
+        .university-title {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: #181616;
+            margin-bottom: 25px;
+            font-family: Arial, sans-serif;
+        }
+
+        .error-code {
+            font-size: 110px;
+            font-weight: bold;
+            color: #0e5603;
+            margin: 0;
+            line-height: 1;
+        }
+
+        h1 {
+            font-size: 28px;
+            margin-top: 10px;
+            margin-bottom: 20px;
+            color: #002147;
+            font-weight: normal;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #444444;
+            margin-bottom: 30px;
+        }
+
+        /* Навигационные ссылки для студентов и преподавателей ПГТУ */
+        .links-title {
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #777777;
+            margin-bottom: 15px;
+            font-family: Arial, sans-serif;
+        }
+
+        .navigation-links {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 35px;
+        }
+
+        .navigation-links a {
+            color: #002147;
+            text-decoration: none;
+            font-size: 16px;
+            transition: color 0.2s;
+        }
+
+        .navigation-links a:hover {
+            color: #b30000; /* Контрастный бордовый акцент при наведении */
+            text-decoration: underline;
+        }
+
+        /* Академическая кнопка «Вернуться» */
+        .btn-home {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #002147;
+            color: #ffffff;
+            text-decoration: none;
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-radius: 0;
+            transition: background-color 0.2s;
+        }
+
+        .btn-home:hover {
+            background-color: #1e3f66;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="error-container">
+        <div class="university-title">Поволжский государственный технологический университет</div>
+        <div class="error-code">404</div>
+        <h1>Страница не найдена</h1>
+        <p>
+            Запрашиваемый вами академический ресурс или документ перемещен, удален или временно недоступен. Пожалуйста, воспользуйтесь официальными директориями университета.
+        </p>
+
+        <div class="links-title">Полезные ресурсы Волгатеха:</div>
+        <div class="navigation-links">
+            <a href="#">— Образовательный портал (ЭИОС)</a>
+            <a href="#">— Расписание учебных занятий</a>
+            <a href="#">— Официальный сайт ПГТУ (marstu.net)</a>
+            <a href="#">— Личный кабинет студента</a>
+        </div>
+
+        <a href="#" class="btn-home">На главную страницу</a>
+    </div>
+
+</body>
+</html>

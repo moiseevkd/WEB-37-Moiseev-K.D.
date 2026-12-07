@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo list</title>
+    <!-- Шрифты и иконки FontAwesome (используются в скрипте методички) -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <!-- Подключение стилей по относительному пути -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <div id="newtask">
+            <!-- Увеличенное поле для ввода согласно ТЗ методички -->
+            <input type="text" placeholder="Введите описание задачи">
+            <!-- Кнопка со встроенной SVG-иконкой плюса вместо текста "Добавить" -->
+            <button id="push">
+                <svg xmlns="http://w3.org" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            </button>
+        </div>
+        <div id="tasks"></div>
+    </div>
+
+    <!-- Подключение скрипта по относительному пути -->
+    <script src="js/todo.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дорожные знаки</title>
+    <style>
+        /* Базовая стилизация страницы */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+
+        p {
+            margin: 30px 0;
+            display: flex;
+            gap: 15px;
+            justify-content: flex-start;
+            flex-wrap: wrap; /* Чтобы сетка не ломалась на маленьких экранах */
+        }
+
+        /* Контейнер для знака (позиционирование подсказки) */
+        .sign-box {
+            position: relative;
+            display: inline-block;
+        }
+
+        .sign-box img {
+            width: 120px;
+            height: auto;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        .sign-box img:hover {
+            transform: scale(1.05); /* Эффект увеличения знака при наведении */
+        }
+
+        /* 🌟 Создание всплывающей подсказки на чистом CSS */
+        .sign-box::after {
+            content: attr(data-hint); /* Динамически подставляем текст из атрибута data-hint */
+            position: absolute;
+            bottom: 110%; /* Размещение подсказки строго над знаком */
+            left: 50%;
+            transform: translateX(-50%) scale(0.8);
+            
+            /* Внешний вид окна подсказки */
+            background-color: rgba(51, 51, 51, 0.95);
+            color: #ffffff;
+            padding: 8px 12px;
+            font-size: 12px;
+            border-radius: 6px;
+            white-space: nowrap;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+            border: 1px solid #444444;
+            
+            /* Эффект плавного появления */
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.2s, transform 0.2s;
+            z-index: 100;
+        }
+
+        /* Отображение подсказки при наведении курсора */
+        .sign-box:hover::after {
+            opacity: 1;
+            transform: translateX(-50%) scale(1);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Первый параграф: 5 предупреждающих знаков -->
+    <p>
+        <div class="sign-box" data-hint="Предупреждающий знак: Выезд на набережную"><img src="signs/1_10.svg" alt="Выезд на набережную"></div>
+        <div class="sign-box" data-hint="Предупреждающий знак: Скользкая дорога"><img src="signs/1_15.svg" alt="Скользкая дорога"></div>
+        <div class="sign-box" data-hint="Предупреждающий знак: Двустороннее движение"><img src="signs/1_21.svg" alt="Двустороннее движение"></div>
+        <div class="sign-box" data-hint="Предупреждающий знак: Дикие животные"><img src="signs/1_27.svg" alt="Дикие животные"></div>
+        <div class="sign-box" data-hint="Предупреждающий знак: Боковой ветер"><img src="signs/1_29.svg" alt="Боковой ветер"></div>
+    </p>
+
+    <!-- Второй параграф: знаки приоритета и особых предписаний -->
+    <p>
+        <div class="sign-box" data-hint="Знак приоритета: Главная дорога"><img src="signs/2_1.svg" alt="Главная дорога"></div>
+        <div class="sign-box" data-hint="Предупреждающий знак: Пересечение со второстепенной дорогой"><img src="signs/2_3_1.svg" alt="Пересечение со второстепенной дорогой"></div>
+        <div class="sign-box" data-hint="Знак приоритета: Движение без остановки запрещено (STOP)"><img src="signs/2_5.svg" alt="STOP"></div>
+        <div class="sign-box" data-hint="Знак приоритета: Преимущество встречного движения"><img src="signs/2_6.svg" alt="Преимущество встречного движения"></div>
+        <div class="sign-box" data-hint="Знак особых предписаний: Выезд на дорогу с реверсивным движением"><img src="signs/2_7.svg" alt="Выезд на реверсивную дорогу"></div>
+    </p>
+
+    <!-- Третий параграф: запрещающие знаки -->
+    <p>
+        <div class="sign-box" data-hint="Запрещающий знак: Ограничение массы, приходящейся на ось транспортного средства (8т)"><img src="signs/3_4.svg" alt="Ограничение массы на ось"></div>
+        <div class="sign-box" data-hint="Запрещающий знак: Движение транспортных средств с прицепом запрещено"><img src="signs/3_7.svg" alt="Движение с прицепом запрещено"></div>
+        <div class="sign-box" data-hint="Запрещающий знак: Движение пешеходов запрещено"><img src="signs/3_10.svg" alt="Движение пешеходов запрещено"></div>
+        <div class="sign-box" data-hint="Запрещающий знак: Ограничение высоты (4.5м)"><img src="signs/3_13.svg" alt="Ограничение высоты"></div>
+        <div class="sign-box" data-hint="Запрещающий знак: Разворот запрещен"><img src="signs/3_19.svg" alt="Разворот запрещен"></div>
+    </p>
+
+</body>
+</html>
